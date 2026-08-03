@@ -1,0 +1,11 @@
+.venv/
+__pycache__/
+*.pyc
+.env
+*.zip
+data/raw/
+submissions/
+.DS_Store
+*.egg-info/
+dist/
+*.kaggle_auth.json
